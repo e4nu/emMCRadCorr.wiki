@@ -6,29 +6,29 @@ You do not need to compile GENIE to use the scripts, but you do need to setup th
 
 To submit the jobs in the grid, with a specific flux file and a pre-generated GENIE spline: 
 ```
-python eAScatteringGridSubmitter.py 
---jobs-topdir /pnfs/<group>/scratch/users/<your_user>/<your_folder> 
---total-xsec <xsec_file>.xml 
---config-dir <possible_configuration_dir>
---probe-list 11 
---e-ntotevents <N_Events> 
---flux <flux>.root,hradflux 
---e-minenergy-fluxrange <Min_E> 
---e-maxenergy-fluxrange <Max_E> 
---starting-point 4 
---no-ghep-output 
---gst-output 
---hepmc3-output 
---tune <YOUR GENIE TUNE TO RUN> 
---e-tgt-list <target_Pdg> 
---store-comitinfo 
---subjob-disk 3GB 
---subjob-memory 3GB 
---mainjob-memory 10GB 
---mainjob-disk 10GB 
---git-location https://github.com/sjgardiner/Generator.git 
---git-branch hepmc3 
---submit-jobs 
+python eAScatteringGridSubmitter.py \
+--jobs-topdir /pnfs/<group>/scratch/users/<your_user>/<your_folder> \
+--total-xsec <xsec_file>.xml \
+--config-dir <possible_configuration_dir> \
+--probe-list 11 \
+--e-ntotevents <N_Events> \
+--flux <flux>.root,hradflux \
+--e-minenergy-fluxrange <Min_E> \
+--e-maxenergy-fluxrange <Max_E> \
+--starting-point 4 \
+--no-ghep-output \
+--gst-output \
+--hepmc3-output \
+--tune <YOUR GENIE TUNE TO RUN> \
+--e-tgt-list <target_Pdg> \
+--store-comitinfo \
+--subjob-disk 3GB \
+--subjob-memory 3GB \
+--mainjob-memory 10GB \
+--mainjob-disk 10GB \
+--git-location https://github.com/sjgardiner/Generator.git \
+--git-branch hepmc3 \
+--submit-jobs \
 ```
 It is important your `jobs-topdir` directory is in pnfs `scratch` or `persistent`. You can enable a gst and hepmc3 output. Both will be stored in the specified `jobs-topdir` directory. If you did not pre-generate the splines, set the `--starting-point` to 0. For additional details, check the GENIE scripts itself.
 
