@@ -39,4 +39,6 @@ python eAScatteringGridSubmitter.py --jobs-topdir /pnfs/genie/scratch/users/jten
 
 You can now use the ```submit_rad_GENIE_gpvm.py``` script to run the full chain. See an example below:
 
-```python submit_rad_GENIE_gpvm.py --directory /pnfs/genie/scratch/users/jtenavid/GENIE_e4nu_Generations/2024Generation/Analysis/Carbon/2GeV/ --ebeam-energy 2.261 --model vanderhaghen --target 1000060120 --genie-git-location https://github.com/e4nu/Generator-NuHepMC.git --genie-git-branch hepmc3-Q204 --tune GEM21_11a_00_000 --xsec /pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/2024Splines/GEM21_11a_Dipole_Q2_04_eNuclei.xml --nevents 100000000 --gst-output --no-ghep-output  --config-dir /pnfs/genie/persistent/users/jtenavid/e4nu_files/e4nu-config-files/e4nu-GENIE-config/ --event-gen-list EM```
+```
+python submit_rad_GENIE_gpvm.py --directory /pnfs/genie/scratch/users/jtenavid/GENIE_e4nu_Generations/2024Generation/Analysis/Carbon/2GeV/ --ebeam-energy 2.261 --model vanderhaghen --target 1000060120 --genie-git-location https://github.com/e4nu/Generator-NuHepMC.git --genie-git-branch hepmc3-Q204 --tune GEM21_11a_00_000 --xsec /pnfs/genie/persistent/users/jtenavid/e4nu_files/GENIE_Files/2024Splines/GEM21_11a_Dipole_Q2_04_eNuclei.xml --nevents 100000000 --gst-output --no-ghep-output  --config-dir /pnfs/genie/persistent/users/jtenavid/e4nu_files/e4nu-config-files/e4nu-GENIE-config/ --event-gen-list EM
+```
