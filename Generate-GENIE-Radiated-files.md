@@ -52,3 +52,5 @@ This command creates a number of files and directories within the specified main
 - `rad_flux.sh` : computes the flux radiated histogram to be used by GENIE or other event generators. It is recommended to run it locally and edit the `grid_submission.xml` to skip this step. This is specially of interest when you plan to reuse the computed flux. Store the file in persistent to refer to it (`--input-radflux`). 
 - `master-routine_validation_01-eScattering/` : contains GENIE events generated with the "radiated" flux (before fully including radiative effects!)
 - `radcorr/` :  contains fully radiated events. 
+
+To source the jobs, exit the container and run `source fnal_dag_submit.fnal;`
