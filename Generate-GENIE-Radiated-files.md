@@ -27,8 +27,10 @@ The scripts to run GENIE with radiative corrections are in the `scripts/` direct
 
 The script takes in several inputs. You can print out the whole list of inputs with `python submit_rad_GENIE_gpvm.py -h`. The most important input is to use the correct Generator version (GENIE, others) so that it stores the events in GHEPMC format. For GENIE, it is not the default behaviour. 
 
-The correct GENIE version can be found here: \url{https://github.com/e4nu/Generator-NuHepMC.git}. This is forked from S.Gardiner's repository. This work will eventually be merged into GENIE. In the e4nu repository, different branches exist so we can run our events with the correct Q2 cut: 
+The correct GENIE version can be found here: https://github.com/e4nu/Generator-NuHepMC.git. This is forked from S.Gardiner's repository. This work will eventually be merged into GENIE. In the e4nu repository, different branches exist so we can run our events with the correct Q2 cut: 
+
 <img width="261" alt="image" src="https://github.com/user-attachments/assets/2503123b-80a1-48e1-8d55-3c3787c9db73" />
+
 Feel free to add new branches if a new Q2 cut must be used in your analysis. 
 
 In this tutorial example, I want to generate 2.261 GeV electron-Carbon events, using a Q2 cut of 0.4 GeV2. We use the `GEM21_11a_00_000` tune (which uses Susa for QE and MEC models). I will use a pre-computed spline (this script does not handle spline generation) from:
