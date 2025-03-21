@@ -54,3 +54,13 @@ This command creates a number of files and directories within the specified main
 - `radcorr/` :  contains fully radiated events. 
 
 To source the jobs, exit the container and run `source fnal_dag_submit.fnal;`
+
+If it is your first time, you will be asked to authenticate from the browser: 
+
+<img width="571" alt="image" src="https://github.com/user-attachments/assets/8ccd85c3-9b73-4601-b426-df56e8984cb5" />
+
+Click on the link and authenticate using your FNAL services password. 
+
+<img width="948" alt="image" src="https://github.com/user-attachments/assets/0c8e6a3c-daf4-453f-b57b-468f942d1895" />
+
+Now, your jobs are running. To check their status: `jobsub_q -G genie`
