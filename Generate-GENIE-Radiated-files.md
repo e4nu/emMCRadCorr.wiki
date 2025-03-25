@@ -64,3 +64,5 @@ Click on the link and authenticate using your FNAL services password.
 <img width="948" alt="image" src="https://github.com/user-attachments/assets/0c8e6a3c-daf4-453f-b57b-468f942d1895" />
 
 Now, your jobs are running. To check their status: `jobsub_q -G genie`
+
+NOTE: For some unknown reason, the script stops after each block of parallel jobs. So it is necessary to edit the global file to delete each bunch of parallel jobs to complete the chain...
